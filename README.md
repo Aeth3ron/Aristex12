@@ -1,115 +1,128 @@
-# 👋 Hello, I'm Aris Maximilian Kuhs
-
 <div align="center">
-  <img src="https://media.giphy.com/media/pVGsAWjzvXcZW4ZBTE/giphy.gif" width="100%" height="auto" />
+
+<a href="https://aeth3ron.io/en"><img src="assets/aeth3ron.jpg" alt="aeth3ron.io: from zero to root" width="100%" /></a>
+
+# Aris Maximilian Kuhs · `aeth3ron`
+
+**Pentester (OSCP+) · Full-stack developer · Madrid, Spain**
+
+[![Website](https://img.shields.io/badge/aeth3ron.io-0a0a0a?style=for-the-badge&logo=astro&logoColor=f5b942)](https://aeth3ron.io/en)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aeth3ron_io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arismaximiliankuhs)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/aeth3ron)
+[![Email](https://img.shields.io/badge/contact@aeth3ron.io-333333?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@aeth3ron.io)
+
 </div>
 
-I'm a **Junior Penetration Tester** and **Full-Stack Developer** passionate about offensive security, reverse engineering, and solving complex technical challenges. I thrive in competitive environments where learning never stops and every obstacle is an opportunity to grow.
+## whoami
 
+I work as a **junior pentester**, and before that I was a **developer**. Coming from programming is why I care about the *why*: why a flaw exists and how it breaks.
 
-## 🚀 About Me
+- 🔐 **OSCP+ / OSCP** (January 2026) and **eJPT** (December 2024).
+- ✍️ I publish offensive-security writeups in Spanish and English at **[aeth3ron.io](https://aeth3ron.io/en)**: Hack The Box, Proving Grounds, Active Directory, web and Linux, with the reasoning behind every command.
+- 🧭 I wrote down the whole **[road to the OSCP](https://aeth3ron.io/en/roadmap-oscp)**, from a first exam with 0 points to passing with 70.
+- 🛠️ I still build for the web: the sites below are designed and coded by me.
+- 🏁 2nd place at IMMUNE Olympics · Hacking Fest 2022.
 
-- 💻 **Web Developer** with solid experience in both front-end and back-end stacks.
-- 🔐 **Cybersecurity Enthusiast**, member of the Cybersecurity Club at Universidad Europea.
-- 🧠 **Competitor**, 2nd place at IMMUNE Olympics - Hacking Fest 2022.
-- 🏁 Constantly pushing boundaries through projects, CTFs, and research.
+> Most of my recent work lives in private repositories, so the best way to see it is live.
 
+## Featured websites
 
-## 🛡️ Pentesting & Cybersecurity
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aeth3ron.io/en"><img src="assets/aeth3ron.jpg" alt="aeth3ron.io" /></a>
+      <h3><a href="https://aeth3ron.io/en">aeth3ron.io</a></h3>
+      <p>My hacking writeups site. Bilingual (ES/EN), OSCP learning routes with progress tracking, RSS, and a hand-written WebGL renderer that draws the logo with code. No trackers, no cookies.</p>
+      <p><code>Astro</code> <code>WebGL</code> <code>Cloudflare Pages</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kuhslab.com"><img src="assets/kuhslab.jpg" alt="kuhslab.com" /></a>
+      <h3><a href="https://kuhslab.com">kuhslab.com</a></h3>
+      <p>Corporate site for KUHS Laboratory, a bioinformatics network for mRNA design based in Dubai. Editorial layout with an interactive 3D globe.</p>
+      <p><code>Astro</code> <code>3D / WebGL</code> <code>Cloudflare Pages</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://senal-ruido.aris-kuhs.workers.dev"><img src="assets/senal-ruido.jpg" alt="SEÑAL/RUIDO" /></a>
+      <h3><a href="https://senal-ruido.aris-kuhs.workers.dev">SEÑAL/RUIDO</a></h3>
+      <p>A multiplayer social-deduction horror game that runs in the browser. A polar station, nine days without contact, and one of you is not human. In Spanish.</p>
+      <p><code>Three.js</code> <code>JavaScript</code> <code>Cloudflare Workers</code></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
-### 🎓 Certifications
-![eJPT](https://img.shields.io/badge/eJPT-CERTIFIED-blue)  
-Certified in foundational penetration testing methodologies and tools.
+## Writeups
 
-![OSCP](https://img.shields.io/badge/OSCP-in--progress-orange)  
-Currently pursuing the **Offensive Security Certified Professional**, focused on real-world exploit development and red teaming.
+Every writeup is the whole chain, from recon to root, written so you can reproduce it in a lab.
 
-### 🔧 Technical Focus
-- Windows privilege escalation (DLL Hijacking, UAC Bypass, Token Impersonation, etc.)
-- Post-exploitation techniques and credential dumping
-- Red teaming and adversary simulation
-- Active Directory enumeration and attacks
+| Machine | Target | Chain |
+| --- | --- | --- |
+| [Vault](https://aeth3ron.io/en/writeups/vault) | Windows · Active Directory | Malicious LNK over SMB, NTLMv2 capture, GPO abuse via GenericWrite |
+| [Nagoya](https://aeth3ron.io/en/writeups/nagoya) | Windows · Active Directory | Password spraying, GenericAll, Silver Ticket for MSSQL, SeImpersonate |
+| [Resourced](https://aeth3ron.io/en/writeups/resourced) | Windows · Active Directory | LDAP leak, ntds.dit dump, pass-the-hash, RBCD on the DC |
+| [Hokkaido](https://aeth3ron.io/en/writeups/hokkaido) | Windows · Active Directory | MSSQL impersonation, targeted Kerberoasting, SeBackupPrivilege |
+| [Heist](https://aeth3ron.io/en/writeups/heist) | Windows | SSRF to NTLM capture, gMSA password read, SeRestorePrivilege |
+| [Editor](https://aeth3ron.io/en/writeups/editor) | Linux | XWiki RCE (CVE-2025-24893), SUID abuse on ndsudo (CVE-2024-32019) |
 
-### 🕹️ CTF & Lab Engagement
-- Active on **Hack The Box**, **TryHackMe**, and other virtual labs.
-- Passionate about solving real-world challenges to sharpen my skills.
+**[All writeups →](https://aeth3ron.io/en/writeups)** · **[Road to the OSCP →](https://aeth3ron.io/en/roadmap-oscp)** · **[RSS](https://aeth3ron.io/rss/en.xml)**
 
+## Certifications
 
-## 🛠️ Skills
+![OSCP+](https://img.shields.io/badge/OSCP%2B-Certified-e4572e?style=for-the-badge)
+![OSCP](https://img.shields.io/badge/OSCP-Certified-e4572e?style=for-the-badge)
+![eJPT](https://img.shields.io/badge/eJPT-Certified-1f6feb?style=for-the-badge)
 
-### 💻 Programming Languages
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-336791?style=for-the-badge&logo=oracle&logoColor=white)
+## Toolbox
 
-### 🗃️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+**Offensive security**
+Active Directory attacks (Kerberoasting, RBCD, delegation and ACL abuse) · Windows and Linux privilege escalation · web exploitation (SQLi, SSRF, file inclusion, RCE) · pivoting and post-exploitation
 
-### 📚 Frameworks & Libraries
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+**Languages**
 
-### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
+**Frameworks and platforms**
 
-## 🌍 Languages
-- 🇩🇪 **German** – Native  
-- 🇪🇸 **Spanish** – Native  
-- 🇬🇧 **English** – Proficient  
-- 🗣 **Catalan** – Proficient  
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers_%26_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## Open-source projects
 
-## 🤝 Soft Skills
-- 🔄 Adaptability  
-- 💬 Clear Communication  
-- ⚡ Fast Learning  
-- 🧩 Problem Solving  
-- 🤝 Team Collaboration
+Earlier work from my web development studies:
 
+- **[BrainWave](https://github.com/Aeth3ron/BrainWave)**: a web app to help people with ADHD. PHP, JavaScript, HTML, CSS.
+- **[MyProTask Front](https://github.com/Aeth3ron/MyProTask_front)**: employee and project management front end. Angular, TypeScript.
+- **[MyProTask Back](https://github.com/Aeth3ron/MyProTask_back)**: REST API behind MyProTask. Java, Spring.
 
-## 🌟 Projects
+## Spoken languages
 
-### [🧠 BrainWave](https://github.com/Aristex12/BrainWave)
-A PHP-based project for helping people with ADHD.  
-**Technologies**: HTML, CSS, PHP, JavaScript
+🇩🇪 German (native) · 🇪🇸 Spanish (native) · 🇬🇧 English (proficient) · Catalan (proficient)
 
-### [📋 MyProTask Front](https://github.com/Aristex12/MyProTask_front)
-A front-end application for managing employees and projects.  
-**Technologies**: Angular, TypeScript, CSS
+## Contact
 
-### [🧩 MyProTask Back](https://github.com/Aristex12/MyProTask_back)
-A complete backend system for employee/project management.  
-**Technologies**: Java, Spring, REST API
+Write to me about work, collaborations, a question on a writeup, or if you are preparing for the OSCP.
 
-### [🧰 Privilege Escalation Toolkit (WIP)](https://github.com/Aristex12/windows_pe)
-Collection of categorized PE techniques: DLL Hijacking, UAC Bypass, Token Impersonation, etc.
+- 📧 [contact@aeth3ron.io](mailto:contact@aeth3ron.io) ([PGP key](https://aeth3ron.io/pgp.asc))
+- 💼 [linkedin.com/in/arismaximiliankuhs](https://www.linkedin.com/in/arismaximiliankuhs)
+- ▶️ [youtube.com/@aeth3ron_io](https://www.youtube.com/@aeth3ron_io) · [instagram.com/aeth3ron](https://www.instagram.com/aeth3ron) · [x.com/aeth3ron](https://x.com/aeth3ron) · [tiktok.com/@aeth3ron_](https://www.tiktok.com/@aeth3ron_)
 
-
-## 📞 Contact
-
-- 📧 **Email**: aristex@hotmail.com  
-- 💼 **LinkedIn**: [linkedin.com/in/arismaximiliankuhs](https://www.linkedin.com/in/arismaximiliankuhs)
-
----
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aristex12&show_icons=true&theme=radical)  
-![Profile Views](https://komarev.com/ghpvc/?username=Aristex12&color=blueviolet)
-
----
-
-> *"I seek out challenges that test my limits. Whether in coding or competition, I thrive on growth, learning, and delivering impactful results."*
-
+<div align="center">
+<sub>Break it. From zero to root.</sub>
+</div>
