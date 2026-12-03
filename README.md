@@ -121,7 +121,7 @@ Write to me about work, collaborations, a question on a writeup, or if you are p
 
 - 📧 [contact@aeth3ron.io](mailto:contact@aeth3ron.io) ([PGP key](https://aeth3ron.io/pgp.asc))
 - 💼 [linkedin.com/in/arismaximiliankuhs](https://www.linkedin.com/in/arismaximiliankuhs)
-- ▶️ [youtube.com/@aeth3ron_io](https://www.youtube.com/@aeth3ron_io) · [instagram.com/aeth3ron](https://www.instagram.com/aeth3ron) · [x.com/aeth3ron](https://x.com/aeth3ron) · [tiktok.com/@aeth3ron_](https://www.tiktok.com/@aeth3ron_)
+- ▶️ [youtube.com/@aeth3ron_io](https://www.youtube.com/@aeth3ron_io) · [instagram.com/aeth3ron](https://www.instagram.com/aeth3ron) · [x.com/aeth3ron](https://x.com/aeth3ron) · [tiktok.com/@aeth3ron_io](https://www.tiktok.com/@aeth3ron_io)
 
 <div align="center">
 <sub>Break it. From zero to root.</sub>
